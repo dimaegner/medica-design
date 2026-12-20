@@ -1,0 +1,344 @@
+[
+  {
+    "name": "Главная",
+    "template": "65c222f304e2298fb4abf412",
+    "originalPages": 1,
+    "path": "index.html",
+    "source": "https://medica72.ru/",
+    "title": "Клиника косметологии в Тюмени - запись на прием в клинику красоты и здоровья Медика",
+    "removed": []
+  },
+  {
+    "name": "Акции — список",
+    "template": "65c222f304e2298fb4abf419",
+    "originalPages": 1,
+    "path": "akcii/index.html",
+    "source": "https://medica72.ru/akcii",
+    "title": "Клиника Медика в Тюмени · Акции",
+    "removed": []
+  },
+  {
+    "name": "Аппараты",
+    "template": "65c222f304e2298fb4abf41a",
+    "originalPages": 1,
+    "path": "apparaty/index.html",
+    "source": "https://medica72.ru/apparaty",
+    "title": "Аппараты · Клиника красоты, молодости и здоровья в Тюмени",
+    "removed": []
+  },
+  {
+    "name": "Цены — список",
+    "template": "65c222f304e2298fb4abf41d",
+    "originalPages": 1,
+    "path": "ceny/index.html",
+    "source": "https://medica72.ru/ceny",
+    "title": "Клиника Медика в Тюмени · Цены",
+    "removed": []
+  },
+  {
+    "name": "Контакты",
+    "template": "65c222f304e2298fb4abf428",
+    "originalPages": 1,
+    "path": "kontakty/index.html",
+    "source": "https://medica72.ru/kontakty",
+    "title": "Клиника Медика в Тюмени · Контакты",
+    "removed": []
+  },
+  {
+    "name": "О клинике",
+    "template": "65c222f304e2298fb4abf429",
+    "originalPages": 1,
+    "path": "o-klinike/index.html",
+    "source": "https://medica72.ru/o-klinike",
+    "title": "Клиника Медика в Тюмени · О клинике",
+    "removed": []
+  },
+  {
+    "name": "Отзывы",
+    "template": "65c222f304e2298fb4abf42a",
+    "originalPages": 1,
+    "path": "otzyvy/index.html",
+    "source": "https://medica72.ru/otzyvy",
+    "title": "Отзывы · Клиника красоты, молодости и здоровья в Тюмени",
+    "removed": []
+  },
+  {
+    "name": "Политика обработки данных",
+    "template": "65c222f304e2298fb4abf42c",
+    "originalPages": 1,
+    "path": "politika-obrabotki-pd/index.html",
+    "source": "https://medica72.ru/politika-obrabotki-pd",
+    "title": "Политика обработки персональных данных",
+    "removed": []
+  },
+  {
+    "name": "Согласие на обработку данных",
+    "template": "65c222f304e2298fb4abf430",
+    "originalPages": 1,
+    "path": "soglashenie-na-obrabotku-personalnyh-dannyh/index.html",
+    "source": "https://medica72.ru/soglashenie-na-obrabotku-personalnyh-dannyh",
+    "title": "Соглашение на обработку персональных данных",
+    "removed": []
+  },
+  {
+    "name": "Проблемы — список",
+    "template": "65c222f304e2298fb4abf490",
+    "originalPages": 1,
+    "path": "vse-problemy/index.html",
+    "source": "https://medica72.ru/vse-problemy",
+    "title": "Клиника Медика в Тюмени · Популярные проблемы",
+    "removed": []
+  },
+  {
+    "name": "Специалисты — список",
+    "template": "65c222f304e2298fb4abf49e",
+    "originalPages": 1,
+    "path": "vse-specialisty/index.html",
+    "source": "https://medica72.ru/vse-specialisty",
+    "title": "Все специалисты · Клиника красоты, молодости и здоровья в Тюмени",
+    "removed": []
+  },
+  {
+    "name": "Реквизиты",
+    "template": "671fd30584f24114f58d5548",
+    "originalPages": 1,
+    "path": "rekvezity/index.html",
+    "source": "https://medica72.ru/rekvezity",
+    "title": "Клиника Медика в Тюмени · Реквизиты",
+    "removed": []
+  },
+  {
+    "name": "Направление",
+    "template": "65c222f304e2298fb4abf420",
+    "originalPages": 3,
+    "path": "napravlenie/kosmetologiya/index.html",
+    "source": "https://medica72.ru/napravlenie/kosmetologiya",
+    "title": "Косметология в Тюмени · Медика, клиника красоты, молодости и здоровья",
+    "removed": [
+      {
+        "path": "napravlenie/ginekologiya/index.html",
+        "url": "https://medica72.ru/napravlenie/ginekologiya"
+      },
+      {
+        "path": "napravlenie/trihologiya/index.html",
+        "url": "https://medica72.ru/napravlenie/trihologiya"
+      }
+    ]
+  },
+  {
+    "name": "Процедура",
+    "template": "65c222f304e2298fb4abf423",
+    "originalPages": 22,
+    "path": "procedura/fototerapiya-kozhi-bbl/index.html",
+    "source": "https://medica72.ru/procedura/fototerapiya-kozhi-bbl",
+    "title": "Фототерапия для лица в Тюмени - запись на фототерапию лица, цены в клинике Медика",
+    "removed": [
+      {
+        "path": "procedura/apparatnyy-massazh-indiba/index.html",
+        "url": "https://medica72.ru/procedura/apparatnyy-massazh-indiba"
+      },
+      {
+        "path": "procedura/biorevitalizaciya/index.html",
+        "url": "https://medica72.ru/procedura/biorevitalizaciya"
+      },
+      {
+        "path": "procedura/botulinoterapiya/index.html",
+        "url": "https://medica72.ru/procedura/botulinoterapiya"
+      },
+      {
+        "path": "procedura/chistka-lica/index.html",
+        "url": "https://medica72.ru/procedura/chistka-lica"
+      },
+      {
+        "path": "procedura/fotodinamicheskaya-terapiya-heleo4/index.html",
+        "url": "https://medica72.ru/procedura/fotodinamicheskaya-terapiya-heleo4"
+      },
+      {
+        "path": "procedura/himicheskiy-piling/index.html",
+        "url": "https://medica72.ru/procedura/himicheskiy-piling"
+      },
+      {
+        "path": "procedura/konturnaya-plastika-gub/index.html",
+        "url": "https://medica72.ru/procedura/konturnaya-plastika-gub"
+      },
+      {
+        "path": "procedura/konturnaya-plastika-lica/index.html",
+        "url": "https://medica72.ru/procedura/konturnaya-plastika-lica"
+      },
+      {
+        "path": "procedura/massazh-lica/index.html",
+        "url": "https://medica72.ru/procedura/massazh-lica"
+      },
+      {
+        "path": "procedura/mezoterapiya/index.html",
+        "url": "https://medica72.ru/procedura/mezoterapiya"
+      },
+      {
+        "path": "procedura/mezoterapiya-volosistoy-chasti-golovy/index.html",
+        "url": "https://medica72.ru/procedura/mezoterapiya-volosistoy-chasti-golovy"
+      },
+      {
+        "path": "procedura/mikroigolchatyy-rf-lifting-vivace/index.html",
+        "url": "https://medica72.ru/procedura/mikroigolchatyy-rf-lifting-vivace"
+      },
+      {
+        "path": "procedura/mikrotokovaya-terapiya/index.html",
+        "url": "https://medica72.ru/procedura/mikrotokovaya-terapiya"
+      },
+      {
+        "path": "procedura/priem-vracha-dermatologa/index.html",
+        "url": "https://medica72.ru/procedura/priem-vracha-dermatologa"
+      },
+      {
+        "path": "procedura/priem-vracha-dermatovenerologa/index.html",
+        "url": "https://medica72.ru/procedura/priem-vracha-dermatovenerologa"
+      },
+      {
+        "path": "procedura/priem-vracha-kosmetologa/index.html",
+        "url": "https://medica72.ru/procedura/priem-vracha-kosmetologa"
+      },
+      {
+        "path": "procedura/priem-vracha-trihologa/index.html",
+        "url": "https://medica72.ru/procedura/priem-vracha-trihologa"
+      },
+      {
+        "path": "procedura/prokol-ushey/index.html",
+        "url": "https://medica72.ru/procedura/prokol-ushey"
+      },
+      {
+        "path": "procedura/prp-tekrapiya-dlya-volos/index.html",
+        "url": "https://medica72.ru/procedura/prp-tekrapiya-dlya-volos"
+      },
+      {
+        "path": "procedura/smas-lifting/index.html",
+        "url": "https://medica72.ru/procedura/smas-lifting"
+      },
+      {
+        "path": "procedura/uhod-za-kozhey/index.html",
+        "url": "https://medica72.ru/procedura/uhod-za-kozhey"
+      }
+    ]
+  },
+  {
+    "name": "Проблема",
+    "template": "65c222f304e2298fb4abf422",
+    "originalPages": 15,
+    "path": "problema/vyglyadet-molozhe/index.html",
+    "source": "https://medica72.ru/problema/vyglyadet-molozhe",
+    "title": "Выглядеть моложе · Тюмень · Медика, клиника красоты, молодости и здоровья",
+    "removed": [
+      {
+        "path": "problema/chernye-tochki/index.html",
+        "url": "https://medica72.ru/problema/chernye-tochki"
+      },
+      {
+        "path": "problema/morshchiny/index.html",
+        "url": "https://medica72.ru/problema/morshchiny"
+      },
+      {
+        "path": "problema/oteki/index.html",
+        "url": "https://medica72.ru/problema/oteki"
+      },
+      {
+        "path": "problema/pigmentnye-pyatna/index.html",
+        "url": "https://medica72.ru/problema/pigmentnye-pyatna"
+      },
+      {
+        "path": "problema/podtyanut-oval-lica/index.html",
+        "url": "https://medica72.ru/problema/podtyanut-oval-lica"
+      },
+      {
+        "path": "problema/povyshennaya-potlivost/index.html",
+        "url": "https://medica72.ru/problema/povyshennaya-potlivost"
+      },
+      {
+        "path": "problema/pryshchi-i-akne/index.html",
+        "url": "https://medica72.ru/problema/pryshchi-i-akne"
+      },
+      {
+        "path": "problema/shramy-i-rubcy/index.html",
+        "url": "https://medica72.ru/problema/shramy-i-rubcy"
+      },
+      {
+        "path": "problema/sosudy-na-lice/index.html",
+        "url": "https://medica72.ru/problema/sosudy-na-lice"
+      },
+      {
+        "path": "problema/suhaya-kozha/index.html",
+        "url": "https://medica72.ru/problema/suhaya-kozha"
+      },
+      {
+        "path": "problema/ustalyy-vid/index.html",
+        "url": "https://medica72.ru/problema/ustalyy-vid"
+      },
+      {
+        "path": "problema/uvelichit-guby/index.html",
+        "url": "https://medica72.ru/problema/uvelichit-guby"
+      },
+      {
+        "path": "problema/vtoroy-podborodok/index.html",
+        "url": "https://medica72.ru/problema/vtoroy-podborodok"
+      },
+      {
+        "path": "problema/vypadayut-volosy/index.html",
+        "url": "https://medica72.ru/problema/vypadayut-volosy"
+      }
+    ]
+  },
+  {
+    "name": "Врач",
+    "template": "65c222f304e2298fb4abf427",
+    "originalPages": 7,
+    "path": "specialisty/skotnikova-nadejda/index.html",
+    "source": "https://medica72.ru/specialisty/skotnikova-nadejda",
+    "title": "Скотникова Надежда Васильевна  · Медика, клиника красоты, молодости и здоровья, Тюмень",
+    "removed": [
+      {
+        "path": "specialisty/gordienko-olga-andreevna/index.html",
+        "url": "https://medica72.ru/specialisty/gordienko-olga-andreevna"
+      },
+      {
+        "path": "specialisty/makienok-elvina-ildusovna/index.html",
+        "url": "https://medica72.ru/specialisty/makienok-elvina-ildusovna"
+      },
+      {
+        "path": "specialisty/petrova-karina-borisovna/index.html",
+        "url": "https://medica72.ru/specialisty/petrova-karina-borisovna"
+      },
+      {
+        "path": "specialisty/pushkareva-yulia/index.html",
+        "url": "https://medica72.ru/specialisty/pushkareva-yulia"
+      },
+      {
+        "path": "specialisty/zakateeva-evgeniya-aleksandrovna/index.html",
+        "url": "https://medica72.ru/specialisty/zakateeva-evgeniya-aleksandrovna"
+      },
+      {
+        "path": "specialisty/zhuravleva-tatyana-evgenevna/index.html",
+        "url": "https://medica72.ru/specialisty/zhuravleva-tatyana-evgenevna"
+      }
+    ]
+  },
+  {
+    "name": "Акция",
+    "template": "65c222f304e2298fb4abf41e",
+    "originalPages": 4,
+    "path": "akcii/professionalnyy-uhod-za-kozhey-ot-mediderma-2/index.html",
+    "source": "https://medica72.ru/akcii/professionalnyy-uhod-za-kozhey-ot-mediderma-2",
+    "title": "Medica",
+    "removed": [
+      {
+        "path": "akcii/klinika-krasoty-molodosti-i-zdorovya/index.html",
+        "url": "https://medica72.ru/akcii/klinika-krasoty-molodosti-i-zdorovya"
+      },
+      {
+        "path": "akcii/siyayushchaya-i-podtyanutaya-kozha-k-novomu-godu-2/index.html",
+        "url": "https://medica72.ru/akcii/siyayushchaya-i-podtyanutaya-kozha-k-novomu-godu-2"
+      },
+      {
+        "path": "akcii/chetkiy-oval-lica-copy/index.html",
+        "url": "https://medica72.ru/akcii/chetkiy-oval-lica-copy"
+      }
+    ]
+  }
+]

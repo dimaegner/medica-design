@@ -1,0 +1,19 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="18" cy="18" r="2" fill="#304353"/>
+<circle cx="18" cy="34" r="2" fill="#304353"/>
+<circle cx="34" cy="18" r="2" transform="rotate(-90 34 18)" fill="#304353"/>
+<circle cx="18" cy="10" r="2" fill="#304353"/>
+<circle cx="10" cy="18" r="2" transform="rotate(-90 10 18)" fill="#304353"/>
+<circle cx="18" cy="26" r="2" fill="#304353"/>
+<circle cx="26" cy="18" r="2" transform="rotate(-90 26 18)" fill="#304353"/>
+<circle cx="18" cy="2" r="2" fill="#304353"/>
+<circle cx="2" cy="18" r="2" transform="rotate(-90 2 18)" fill="#304353"/>
+<circle cx="29.3135" cy="6.68622" r="2" transform="rotate(-135 29.3135 6.68622)" fill="#304353"/>
+<circle cx="6.68622" cy="6.68652" r="2" transform="rotate(135 6.68622 6.68652)" fill="#304353"/>
+<circle cx="12.3428" cy="23.6569" r="2" transform="rotate(-135 12.3428 23.6569)" fill="#304353"/>
+<circle cx="23.6569" cy="23.6572" r="2" transform="rotate(135 23.6569 23.6572)" fill="#304353"/>
+<circle cx="23.6572" cy="12.3434" r="2" transform="rotate(-135 23.6572 12.3434)" fill="#304353"/>
+<circle cx="12.3434" cy="12.3428" r="2" transform="rotate(135 12.3434 12.3428)" fill="#304353"/>
+<circle cx="6.68652" cy="29.3142" r="2" transform="rotate(-135 6.68652 29.3142)" fill="#304353"/>
+<circle cx="29.3142" cy="29.3135" r="2" transform="rotate(135 29.3142 29.3135)" fill="#304353"/>
+</svg>

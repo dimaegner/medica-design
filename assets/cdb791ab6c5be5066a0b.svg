@@ -1,0 +1,11 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 38V32" stroke="#304353" stroke-width="2" stroke-linecap="square"/>
+<path d="M32.728 32.728L28.4854 28.4854" stroke="#304353" stroke-width="2" stroke-linecap="square"/>
+<path d="M38 20L32 20" stroke="#304353" stroke-width="2" stroke-linecap="square"/>
+<path d="M32.728 7.27201L28.4854 11.5146" stroke="#304353" stroke-width="2" stroke-linecap="square"/>
+<path d="M20 8V2" stroke="#304353" stroke-width="2" stroke-linecap="square"/>
+<path d="M11.5151 11.5146L7.27246 7.27197" stroke="#304353" stroke-width="2" stroke-linecap="square"/>
+<path d="M8 20L2 20" stroke="#304353" stroke-width="2" stroke-linecap="square"/>
+<path d="M11.5151 28.4854L7.27246 32.728" stroke="#304353" stroke-width="2" stroke-linecap="square"/>
+<circle cx="20" cy="20" r="6" fill="#304353"/>
+</svg>
